@@ -26,7 +26,7 @@
 
             int[] nums = [3, 5, -4, 8, 11, 1, -1, 6];
             int count = 0;
-            Console.WriteLine("neter number");
+            Console.WriteLine("enter number");
 
             int number = int.Parse(Console.ReadLine());
             for (int i = 0; i < nums.Length; i++)

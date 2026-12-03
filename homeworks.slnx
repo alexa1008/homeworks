@@ -1,7 +1,9 @@
 <Solution>
   <Project Path="7davaleba/7davaleba.csproj" Id="8857e0d4-f5c0-4260-b26d-832f6e5ddb7c" />
+  <Project Path="davaleba10/davaleba10.csproj" Id="18e2c3dd-2a32-4ec4-bf08-544c4f506015" />
   <Project Path="davaleba2(loop)/davaleba2(loop).csproj" Id="aaa7d931-99e3-4589-b9ad-77a654a26da1" />
   <Project Path="davaleba6/davaleba6.csproj" Id="f762aad8-6714-4447-83a8-a64e29c40bbb" />
+  <Project Path="davaleba8/davaleba8.csproj" Id="59930ea0-a644-4fda-aa14-97f8264afa64" />
   <Project Path="homework1/homework1.csproj" />
   <Project Path="saklaso/saklaso.csproj" Id="a6785919-4fc4-4607-a23f-0ea2c38d9343" />
 </Solution>
